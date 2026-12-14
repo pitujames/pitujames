@@ -13,7 +13,7 @@
 | Project | Stack | Highlights | Links |
 | :--- | :--- | :--- | :--- |
 | **Pocket Influencer** | Next.js 16, TypeScript, PostgreSQL, Vercel AI SDK | On-set AI creator companion: 0–2s hooks, 28s teleprompter, 69/69 smoke tests verified | [Live App](https://pocketinfluencer.vercel.app) · [Repo](https://github.com/pitujames/pocket-influencer) |
-| **Creator AI** | Python, MySQL (Aiven), Random Forest, Groq LLaMA 3, Streamlit | YouTube virality prediction (**91% AUC**) trained on 4,370+ video records | [Live App](https://aagttuyfdd2eqnnray2lds.streamlit.app/) · [Repo](https://github.com/pitujames/creator-ai) |
+| **Creator AI** | Python, MySQL (Aiven), Random Forest, Groq LLaMA 3, Streamlit | YouTube virality prediction (**91% AUC**) trained on 4,370+ video records | [Live App](https://creator-ai-7dsjmbygvxzjjrvomxzj2r.streamlit.app/) · [Repo](https://github.com/pitujames/creator-ai) |
 | **Food Trend Intelligence Bot** | Python, Playwright/Requests, Pandas, Gemini/Groq LLM | Autonomous Instagram reel scraper generating daily Excel/CSV & WhatsApp briefings | [Repo](https://github.com/pitujames/food-trend-intelligence-bot) |
 | **Vahanam Architecture** | Laravel 11, React Native, React Vite, MySQL, Twilio | Multi-tenant automotive servicing & spare parts e-commerce system design | [Repo](https://github.com/pitujames/vahanam-architecture) |
 | **Blinkit Ops Intelligence** | SQL (CTEs, Window Functions), Python, Power BI | Analyzed 97,000+ records across 7 tables for SLA breach & peak-hour trends | [Repo](https://github.com/prathmeshjoshi-0/Blinkit-Ops-Intelligence-Python-SQL-Power-BI) |
