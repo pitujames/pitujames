@@ -32,5 +32,5 @@
 
 ## 📫 Connect With Me
 
-- **LinkedIn:** [linkedin.com/in/prathmesh-joshi-09524443a](https://www.linkedin.com/in/prathmesh-joshi-09524443a/)
+- **LinkedIn:** [linkedin.com/in/prathmesh-joshi-analytics](https://www.linkedin.com/in/prathmesh-joshi-analytics/)
 - **Email:** 01.prathmeshjoshi@gmail.com
